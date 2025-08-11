@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Hospital_TestingEFCore_DB.Models
 {
-    class User
+    public class User
     {
     }
 }
