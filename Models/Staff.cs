@@ -8,5 +8,7 @@ namespace Hospital_TestingEFCore_DB.Models
 {
     public class Staff
     {
+        public int StaffID { get; set; }
+        public string StaffRole { get; set; }
     }
 }
