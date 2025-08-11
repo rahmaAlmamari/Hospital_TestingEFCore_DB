@@ -16,5 +16,8 @@ namespace Hospital_TestingEFCore_DB
             optionsBuilder.UseSqlServer("Data Source=DESKTOP-OGTF9QH;Initial Catalog=HospitalTestingEFCoreDB;Integrated Security=True;TrustServerCertificate=True");
         }
         // DbSet properties for each entity
+        public DbSet<Staff> Staffs { get; set; }
+        public DbSet<User> Users { get; set; }
+        public DbSet<Department> Departments { get; set; }
     }
 }
