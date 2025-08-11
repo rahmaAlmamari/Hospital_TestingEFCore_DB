@@ -8,5 +8,10 @@ namespace Hospital_TestingEFCore_DB.Models
 {
     public class BillingService
     {
+        public int BillingServiceID { get; set; }
+        public int BillingID { get; set; }
+        public string ServicesName { get; set; }
+         public double ServiceCost { get; set; }
+
     }
 }
