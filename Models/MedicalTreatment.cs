@@ -8,5 +8,8 @@ namespace Hospital_TestingEFCore_DB.Models
 {
     public class MedicalTreatment
     {
+        public int MedicalTreatmentID { get; set; }
+        public int MedicalRecordsID { get; set; }
+        public string TreatmentPlans { get; set; }
     }
 }
