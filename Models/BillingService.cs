@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Hospital_TestingEFCore_DB.Models
 {
-    class BillingService
+    public class BillingService
     {
     }
 }
